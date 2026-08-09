@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: ccspm-votaciones
+    env: docker
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: API_BASE_URL
+        value: https://inosies.pythonanywhere.com
+    plan: free

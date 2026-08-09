@@ -1,0 +1,95 @@
+body {
+    background: #0f172a url('../../imagenes/ccspm.png') center 30% / cover no-repeat fixed;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    margin: 0;
+    padding: 20px;
+    position: relative;
+}
+body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.5);
+    z-index: 0;
+    pointer-events: none;
+}
+.landing-card {
+    position: relative;
+    z-index: 1;
+    background: rgba(255,255,255,.97);
+    border-radius: 24px;
+    box-shadow: 0 30px 80px rgba(0,0,0,.5);
+    max-width: 900px;
+    width: 100%;
+    overflow: hidden;
+}
+.landing-header {
+    background: linear-gradient(135deg, #1a237e, #3949ab);
+    padding: 40px 48px 32px;
+    text-align: center;
+    color: #fff;
+}
+.landing-header h1 {
+    font-weight: 800;
+    font-size: 2rem;
+    margin-bottom: 4px;
+    letter-spacing: -.5px;
+}
+.landing-header p {
+    opacity: .85;
+    font-size: .95rem;
+    margin-bottom: 0;
+}
+.landing-header .icon-main {
+    font-size: 3rem;
+    margin-bottom: 12px;
+}
+.landing-body {
+    padding: 36px 48px 40px;
+}
+.option-card {
+    border: 2px solid #e8eaf6;
+    border-radius: 16px;
+    padding: 28px 20px;
+    text-align: center;
+    transition: all .25s;
+    cursor: pointer;
+    text-decoration: none;
+    display: block;
+    color: #333;
+    height: 100%;
+    background: #fff;
+}
+.option-card:hover {
+    border-color: #3949ab;
+    background: #f8f9ff;
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(57,73,171,.15);
+    color: #333;
+}
+.option-card .icon {
+    font-size: 2.8rem;
+    color: #3949ab;
+    margin-bottom: 16px;
+}
+.option-card h5 {
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: #1a237e;
+}
+.option-card p {
+    font-size: .85rem;
+    color: #6c757d;
+    margin-bottom: 0;
+}
+.landing-footer {
+    text-align: center;
+    padding: 16px 48px;
+    font-size: .8rem;
+    color: #6c757d;
+    border-top: 1px solid #e9ecef;
+}
